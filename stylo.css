@@ -1,0 +1,444 @@
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  background-color: #f5f5f0;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Título de sección ---------- */
+.titulo-seccion {
+  font-size: 1.3rem;
+  letter-spacing: 0.05em;
+  color: #444;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 6px;
+  margin-bottom: 20px;
+}
+
+/* ---------- Separador de secciones ---------- */
+.seccion {
+  background-color: #fff;
+  padding: 30px 40px;
+  margin: 40px auto;
+  max-width: 960px;
+  border: 1px solid #ddd;
+}
+
+/* PORTADA*/
+
+/* header portada */
+.portada-header {
+  background-color: #1a1a2e;
+  color: #fff;
+  text-align: center;
+
+  margin-top: 20px;
+  margin-right: 30px;
+  margin-bottom: 40px;
+  margin-left: 50px;
+
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  padding-left: 25px;
+
+  border-top: 2px solid red;
+  border-right: 4px dotted blue;
+  border-bottom: 6px double green;
+  border-left: 3px dashed black;
+
+  border-top-left-radius: 10px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 40px;
+}
+
+.portada-header h1 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+/* nav portada */
+.portada-nav {
+  background-color: #eee;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+
+  margin-top: 20px;
+  margin-right: 30px;
+  margin-bottom: 40px;
+  margin-left: 50px;
+
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  padding-left: 25px;
+
+  border-top: 2px solid red;
+  border-right: 4px dotted blue;
+  border-bottom: 6px double green;
+  border-left: 3px dashed black;
+
+  border-top-left-radius: 10px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 40px;
+}
+
+/* enlaces como cajas (botones) */
+.nav-btn {
+  display: inline-block;
+  text-decoration: none;
+  color: #1a1a2e;
+  background-color: #fff;
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+
+  margin-top: 20px;
+  margin-right: 30px;
+  margin-bottom: 40px;
+  margin-left: 50px;
+
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  padding-left: 25px;
+
+  border-top: 2px solid red;
+  border-right: 4px dotted blue;
+  border-bottom: 6px double green;
+  border-left: 3px dashed black;
+
+  border-top-left-radius: 10px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 40px;
+}
+
+.nav-btn:hover {
+  background-color: #1a1a2e;
+  color: #fff;
+}
+
+/* main portada */
+.portada-main {
+  background-color: #fafafa;
+
+  margin-top: 20px;
+  margin-right: 30px;
+  margin-bottom: 40px;
+  margin-left: 50px;
+
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  padding-left: 25px;
+
+  border-top: 2px solid red;
+  border-right: 4px dotted blue;
+  border-bottom: 6px double green;
+  border-left: 3px dashed black;
+
+  border-top-left-radius: 10px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 40px;
+}
+
+/* footer portada */
+.portada-footer {
+  background-color: #1a1a2e;
+  color: #ccc;
+  text-align: center;
+  font-size: 0.9rem;
+
+  margin-top: 20px;
+  margin-right: 30px;
+  margin-bottom: 40px;
+  margin-left: 50px;
+
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  padding-left: 25px;
+
+  border-top: 2px solid red;
+  border-right: 4px dotted blue;
+  border-bottom: 6px double green;
+  border-left: 3px dashed black;
+
+  border-top-left-radius: 10px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 40px;
+}
+
+/* EJERCICIO 1 – TARJETAS */
+
+.tarjeta {
+  min-width: 300px;
+  min-height: 150px;
+
+  margin-top: 20px;
+  margin-right: 30px;
+  margin-bottom: 40px;
+  margin-left: 50px;
+
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  padding-left: 25px;
+
+  border-top: 2px solid red;
+  border-right: 4px dotted blue;
+  border-bottom: 6px double green;
+  border-left: 3px dashed black;
+
+  border-top-left-radius: 10px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 40px;
+}
+
+.tarjeta-1 {
+  background-color: #eaf0fb;
+  color: #1a3a6e;
+}
+
+.tarjeta-2 {
+  background-color: #fef9e7;
+  color: #6e4c1a;
+}
+
+.tarjeta-3 {
+  background-color: #eafaf1;
+  color: #1a6e42;
+}
+
+.resaltar {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* EJERCICIO 2 – CAJA DE CONTENIDO*/
+
+.caja-contenedor {
+  background-color: #f0f0f0;
+
+  margin-top: 20px;
+  margin-right: 30px;
+  margin-bottom: 40px;
+  margin-left: 50px;
+
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  padding-left: 25px;
+
+  border-top: 2px solid red;
+  border-right: 4px dotted blue;
+  border-bottom: 6px double green;
+  border-left: 3px dashed black;
+
+  border-top-left-radius: 10px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 40px;
+}
+
+.caja-articulo {
+  min-width: 300px;
+  min-height: 150px;
+  background-color: #fff;
+  color: #333;
+
+  margin-top: 20px;
+  margin-right: 30px;
+  margin-bottom: 40px;
+  margin-left: 50px;
+
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  padding-left: 25px;
+
+  border-top: 2px solid red;
+  border-right: 4px dotted blue;
+  border-bottom: 6px double green;
+  border-left: 3px dashed black;
+
+  border-top-left-radius: 10px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 40px;
+}
+
+/* EJERCICIO 3 – ESTRUCTURA WEB */
+
+/* header ej3 */
+.ej3-header {
+  background-color: #1a1a2e;
+  color: #fff;
+  width: 100%;
+
+  margin-top: 20px;
+  margin-right: 30px;
+  margin-bottom: 40px;
+  margin-left: 50px;
+
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  padding-left: 25px;
+
+  border-top: 2px solid red;
+  border-right: 4px dotted blue;
+  border-bottom: 6px double green;
+  border-left: 3px dashed black;
+
+  border-top-left-radius: 10px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 40px;
+}
+
+.ej3-header h3 { margin: 0; }
+
+/* nav ej3 */
+.ej3-nav {
+  background-color: #dde3ec;
+  color: #1a1a2e;
+  display: flex;
+  gap: 16px;
+
+  margin-top: 20px;
+  margin-right: 30px;
+  margin-bottom: 40px;
+  margin-left: 50px;
+
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  padding-left: 25px;
+
+  border-top: 2px solid red;
+  border-right: 4px dotted blue;
+  border-bottom: 6px double green;
+  border-left: 3px dashed black;
+
+  border-top-left-radius: 10px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 40px;
+}
+
+.ej3-nav a {
+  text-decoration: none;
+  color: #1a1a2e;
+  font-weight: bold;
+}
+
+/* main ej3 */
+.ej3-main {
+  background-color: #fafafa;
+}
+
+/* section ej3 */
+.ej3-section {
+  display: flex;
+  gap: 0;
+  flex-wrap: wrap;
+}
+
+/* article ej3 */
+.ej3-article {
+  background-color: #fff;
+  color: #222;
+  flex: 2;
+  min-width: 300px;
+  min-height: 150px;
+
+  margin-top: 20px;
+  margin-right: 30px;
+  margin-bottom: 40px;
+  margin-left: 50px;
+
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  padding-left: 25px;
+
+  border-top: 2px solid red;
+  border-right: 4px dotted blue;
+  border-bottom: 6px double green;
+  border-left: 3px dashed black;
+
+  border-top-left-radius: 10px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 40px;
+}
+
+/* aside ej3 */
+.ej3-aside {
+  background-color: #eaf0fb;
+  color: #1a3a6e;
+  flex: 1;
+  min-width: 200px;
+  min-height: 150px;
+
+  margin-top: 20px;
+  margin-right: 30px;
+  margin-bottom: 40px;
+  margin-left: 50px;
+
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  padding-left: 25px;
+
+  border-top: 2px solid red;
+  border-right: 4px dotted blue;
+  border-bottom: 6px double green;
+  border-left: 3px dashed black;
+
+  border-top-left-radius: 10px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 40px;
+}
+
+/* footer ej3 */
+.ej3-footer {
+  background-color: #1a1a2e;
+  color: #ccc;
+  text-align: center;
+  font-size: 0.9rem;
+
+  margin-top: 20px;
+  margin-right: 30px;
+  margin-bottom: 40px;
+  margin-left: 50px;
+
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  padding-left: 25px;
+
+  border-top: 2px solid red;
+  border-right: 4px dotted blue;
+  border-bottom: 6px double green;
+  border-left: 3px dashed black;
+
+  border-top-left-radius: 10px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 40px;
+}

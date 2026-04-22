@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modelo de Caja HTML y CSS</title>
+  <link rel="stylesheet" href="stylo.css" />
+</head>
+<body>
+
+  <header class="portada-header">
+    <h1>Modelo de Caja con HTML y CSS</h1>
+  </header>
+
+  <nav class="portada-nav">
+    <a href="#ejercicio1" class="nav-btn">Ejercicio 1</a>
+    <a href="#ejercicio2" class="nav-btn">Ejercicio 2</a>
+    <a href="#ejercicio3" class="nav-btn">Ejercicio 3</a>
+  </nav>
+
+  <main class="portada-main">
+    <p>
+      Uso correcto del <strong>BOX</strong> en CSS,
+      aplicando margin, padding, border y border radius con medidas específicas
+      en cada uno de sus cuatro lados o esquinas.
+    </p>
+  </main>
+
+  <footer class="portada-footer">
+    <p>Denis Alexander Meza Huarcaya</p>
+  </footer>
+
+  <!-- ==================== EJERCICIO 1: TARJETAS ==================== -->
+  <section id="ejercicio1" class="seccion">
+    <h2 class="titulo-seccion">Ejercicio 1: Tarjetas</h2>
+
+    <article class="tarjeta tarjeta-1">
+      <p>La etiqueta <span class="resaltar">article</span> agrupa contenido independiente dentro de una sección.</p>
+    </article>
+
+    <article class="tarjeta tarjeta-2">
+      <p>El <span class="resaltar">padding</span> define el espacio interior entre el contenido y el borde del elemento.</p>
+    </article>
+
+    <article class="tarjeta tarjeta-3">
+      <p>El <span class="resaltar">margin</span> controla el espacio exterior que separa un elemento de sus vecinos.</p>
+    </article>
+  </section>
+
+  <!-- ==================== EJERCICIO 2: CAJA DE CONTENIDO ==================== -->
+  <main id="ejercicio2" class="seccion">
+    <h2 class="titulo-seccion">Ejercicio 2: Caja de Contenido</h2>
+
+    <section>
+      <div class="caja-contenedor">
+        <article class="caja-articulo">
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Enim, ipsum illo? Saepe,
+             praesentium provident! Voluptates quae, explicabo assumenda porro adipisci est velit 
+             a expedita reiciendis! Fugiat consequatur quas sunt incidunt?
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis minus,
+             obcaecati quam deserunt debitis velit explicabo doloremque amet, incidunt ea
+              libero quod ipsa nemo sit voluptas placeat quae nisi? Possimus.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== EJERCICIO 3: ESTRUCTURA WEB ==================== -->
+  <div id="ejercicio3" class="seccion">
+    <h2 class="titulo-seccion">Ejercicio 3: Estructura Web</h2>
+
+    <header class="ej3-header">
+      <h3>Encabezado del sitio</h3>
+    </header>
+
+    <nav class="ej3-nav">
+      <a href="#">Inicio</a>
+      <a href="#">Servicios</a>
+      <a href="#">Contacto</a>
+    </nav>
+
+    <main class="ej3-main">
+      <section class="ej3-section">
+
+        <article class="ej3-article">
+          <h4>Contenido Principal</h4>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae nulla minus eaque rerum cupiditate magni, perferendis eligendi error dicta, 
+            at ullam omnis odit laudantium dolorem. Corrupti reiciendis nihil distinctio nemo.
+          </p>
+        </article>
+
+        <aside class="ej3-aside">
+          <h4>Lateral</h4>
+          <p>Información complementaria o enlaces relacionados.</p>
+        </aside>
+
+      </section>
+    </main>
+
+    <footer class="ej3-footer">
+      <p>Denis Alexander Meza Huarcaya</p>
+    </footer>
+  </div>
+
+</body>
+</html>
